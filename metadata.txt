@@ -1,0 +1,6 @@
+[general]
+name=JpMeshImposer
+description=Displays Japanese standard area mesh grids (1st to 6th level) and mesh codes on the map canvas.
+version=0.1
+qgisMinimumVersion=3.0
+author=T_Sgawar
